@@ -32,7 +32,7 @@ A console-based food delivery application written in C++ that connects customers
 
 ## Class Diagram
 
-![Class Diagram](UML_Class_Diagram_HomeTaste_Egypt)
+![Class Diagram](UML_Class_Diagram_HomeTaste_Egypt.jpg)
 
 ## How to Run
 
